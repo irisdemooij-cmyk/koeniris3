@@ -1,0 +1,23 @@
+#include <string>
+#include <iostream>
+
+int main()
+{
+   int choice;
+   do
+   {
+     std::cout << "0. Quit" << std::endl << "1. Play Game\n";
+     std::cin>> choice;
+   
+     switch(choice)
+     {
+       case 0:
+         std::cout << "Goodbye"<< std::endl;//eindigd de game
+         return 0;
+       case 1:
+         std::cout << "Let's play"<< std::endl; //dit kan dan de game worden wat hier achter komt en als dat voorbij is gaat ie weer terug naar het menu
+         break;
+     }   
+   }       
+   while(choice !=0);
+}
